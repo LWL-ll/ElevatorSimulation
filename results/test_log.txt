@@ -1,0 +1,14 @@
+PASS single rider hand calculation
+PASS capacity and partially served hall call
+PASS full car can pick up after unloading at the same stop
+PASS opposite-direction pickup at terminal
+PASS same-floor opposite-direction hall calls
+PASS known route ETA and delay penalty
+PASS moving and door residual time in predictor
+PASS reproducible random traffic
+PASS zero traffic and no division errors
+PASS all policies paired workloads, direction and capacity stress
+PASS drain limit reports unfinished passengers
+PASS invalid configuration and arrivals rejected
+PASS CSV export and trace
+All 13 tests passed.

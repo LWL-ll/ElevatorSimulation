@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="520.0" y="38" text-anchor="middle" font-family="Arial" font-size="24" fill="#172b42">E08 - Delay penalty weight (holdout)</text>
+<text x="20" y="271.0" font-family="Arial" font-size="13" text-anchor="middle" transform="rotate(-90 20 271.0)">Mean waiting time (s)</text>
+<text x="520.0" y="60" text-anchor="middle" font-family="Arial" font-size="13" fill="#607386">Error bars: mean ± 1 sample SD (lower bound clipped at 0)</text>
+<line x1="95" y1="460.00" x2="1010" y2="460.00" stroke="#dde6ee"/>
+<text x="85" y="464.00" text-anchor="end" font-family="Arial" font-size="12">0.00</text>
+<line x1="95" y1="384.40" x2="1010" y2="384.40" stroke="#dde6ee"/>
+<text x="85" y="388.40" text-anchor="end" font-family="Arial" font-size="12">3.00</text>
+<line x1="95" y1="308.80" x2="1010" y2="308.80" stroke="#dde6ee"/>
+<text x="85" y="312.80" text-anchor="end" font-family="Arial" font-size="12">6.00</text>
+<line x1="95" y1="233.20" x2="1010" y2="233.20" stroke="#dde6ee"/>
+<text x="85" y="237.20" text-anchor="end" font-family="Arial" font-size="12">9.00</text>
+<line x1="95" y1="157.60" x2="1010" y2="157.60" stroke="#dde6ee"/>
+<text x="85" y="161.60" text-anchor="end" font-family="Arial" font-size="12">12.00</text>
+<line x1="95" y1="82.00" x2="1010" y2="82.00" stroke="#dde6ee"/>
+<text x="85" y="86.00" text-anchor="end" font-family="Arial" font-size="12">15.00</text>
+<rect x="147.50" y="185.69" width="78.00" height="274.31" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="186.50" y1="142.13" x2="186.50" y2="229.26"/><line x1="178.50" y1="142.13" x2="194.50" y2="142.13"/><line x1="178.50" y1="229.26" x2="194.50" y2="229.26"/></g>
+<text x="186.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">0</text>
+<rect x="330.50" y="191.32" width="78.00" height="268.68" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="369.50" y1="147.02" x2="369.50" y2="235.62"/><line x1="361.50" y1="147.02" x2="377.50" y2="147.02"/><line x1="361.50" y1="235.62" x2="377.50" y2="235.62"/></g>
+<text x="369.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">0.25</text>
+<rect x="513.50" y="193.09" width="78.00" height="266.91" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="552.50" y1="148.74" x2="552.50" y2="237.45"/><line x1="544.50" y1="148.74" x2="560.50" y2="148.74"/><line x1="544.50" y1="237.45" x2="560.50" y2="237.45"/></g>
+<text x="552.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">0.5</text>
+<rect x="696.50" y="176.86" width="78.00" height="283.14" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="735.50" y1="137.73" x2="735.50" y2="215.99"/><line x1="727.50" y1="137.73" x2="743.50" y2="137.73"/><line x1="727.50" y1="215.99" x2="743.50" y2="215.99"/></g>
+<text x="735.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">1</text>
+<rect x="879.50" y="179.77" width="78.00" height="280.23" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="918.50" y1="140.43" x2="918.50" y2="219.10"/><line x1="910.50" y1="140.43" x2="926.50" y2="140.43"/><line x1="910.50" y1="219.10" x2="926.50" y2="219.10"/></g>
+<text x="918.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">2</text>
+<rect x="95" y="526" width="14" height="12" rx="2" fill="#d97706"/><text x="115" y="537" font-family="Arial" font-size="13">Delay-aware ETA</text>
+</svg>

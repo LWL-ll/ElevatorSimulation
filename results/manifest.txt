@@ -1,0 +1,13 @@
+ElevatorSimulation paired experiments
+Runs: 1075
+Summary rows: 110
+Test seeds: 101..110
+Calibration seeds: 1..5
+Base horizon (s): 1800
+Floor travel (s): 3
+Door dwell (s): 4
+Max drain (s): 7200
+Calibration-selected alpha: 1
+Main benchmark: alpha=1.0 fixed in advance; E08 holdout reports every alpha.
+Dispatch timestamps are measured in the current environment and are not deterministic.
+E01 is covered by the separate unit test executable.

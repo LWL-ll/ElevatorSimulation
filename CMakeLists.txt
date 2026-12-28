@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.16)
+project(ElevatorSimulation VERSION 1.0 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_library(elevsim_core src/sim.cpp src/experiments.cpp)
+target_include_directories(elevsim_core PUBLIC include)
+if(MSVC)
+  target_compile_options(elevsim_core PRIVATE /W4 /permissive-)
+else()
+  target_compile_options(elevsim_core PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_executable(elevator_sim src/main.cpp)
+target_link_libraries(elevator_sim PRIVATE elevsim_core)
+
+enable_testing()
+add_executable(elevator_tests tests/tests.cpp)
+target_link_libraries(elevator_tests PRIVATE elevsim_core)
+add_test(NAME elevator_tests COMMAND elevator_tests)

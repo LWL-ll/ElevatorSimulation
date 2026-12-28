@@ -1,0 +1,4 @@
+/build/
+/build-msvc/
+__pycache__/
+*.pyc

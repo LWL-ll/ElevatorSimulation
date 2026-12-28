@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="520.0" y="38" text-anchor="middle" font-family="Arial" font-size="24" fill="#172b42">E10 - End-to-end runtime</text>
+<text x="20" y="271.0" font-family="Arial" font-size="13" text-anchor="middle" transform="rotate(-90 20 271.0)">Simulation runtime (ms)</text>
+<text x="520.0" y="60" text-anchor="middle" font-family="Arial" font-size="13" fill="#607386">Error bars: mean ± 1 sample SD (lower bound clipped at 0)</text>
+<line x1="95" y1="460.00" x2="1010" y2="460.00" stroke="#dde6ee"/>
+<text x="85" y="464.00" text-anchor="end" font-family="Arial" font-size="12">0.00</text>
+<line x1="95" y1="384.40" x2="1010" y2="384.40" stroke="#dde6ee"/>
+<text x="85" y="388.40" text-anchor="end" font-family="Arial" font-size="12">0.80</text>
+<line x1="95" y1="308.80" x2="1010" y2="308.80" stroke="#dde6ee"/>
+<text x="85" y="312.80" text-anchor="end" font-family="Arial" font-size="12">1.60</text>
+<line x1="95" y1="233.20" x2="1010" y2="233.20" stroke="#dde6ee"/>
+<text x="85" y="237.20" text-anchor="end" font-family="Arial" font-size="12">2.40</text>
+<line x1="95" y1="157.60" x2="1010" y2="157.60" stroke="#dde6ee"/>
+<text x="85" y="161.60" text-anchor="end" font-family="Arial" font-size="12">3.20</text>
+<line x1="95" y1="82.00" x2="1010" y2="82.00" stroke="#dde6ee"/>
+<text x="85" y="86.00" text-anchor="end" font-family="Arial" font-size="12">4.00</text>
+<rect x="135.12" y="410.69" width="53.19" height="49.31" rx="2" fill="#718096"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="161.72" y1="405.67" x2="161.72" y2="415.70"/><line x1="153.72" y1="405.67" x2="169.72" y2="405.67"/><line x1="153.72" y1="415.70" x2="169.72" y2="415.70"/></g>
+<rect x="192.31" y="407.78" width="53.19" height="52.22" rx="2" fill="#0891b2"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="218.91" y1="401.47" x2="218.91" y2="414.09"/><line x1="210.91" y1="401.47" x2="226.91" y2="401.47"/><line x1="210.91" y1="414.09" x2="226.91" y2="414.09"/></g>
+<rect x="249.50" y="392.37" width="53.19" height="67.63" rx="2" fill="#2563eb"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="276.09" y1="385.65" x2="276.09" y2="399.10"/><line x1="268.09" y1="385.65" x2="284.09" y2="385.65"/><line x1="268.09" y1="399.10" x2="284.09" y2="399.10"/></g>
+<rect x="306.69" y="384.33" width="53.19" height="75.67" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="333.28" y1="374.91" x2="333.28" y2="393.76"/><line x1="325.28" y1="374.91" x2="341.28" y2="374.91"/><line x1="325.28" y1="393.76" x2="341.28" y2="393.76"/></g>
+<text x="247.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">scale_1</text>
+<rect x="440.12" y="349.65" width="53.19" height="110.35" rx="2" fill="#718096"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="466.72" y1="342.54" x2="466.72" y2="356.77"/><line x1="458.72" y1="342.54" x2="474.72" y2="342.54"/><line x1="458.72" y1="356.77" x2="474.72" y2="356.77"/></g>
+<rect x="497.31" y="346.31" width="53.19" height="113.69" rx="2" fill="#0891b2"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="523.91" y1="334.63" x2="523.91" y2="358.00"/><line x1="515.91" y1="334.63" x2="531.91" y2="334.63"/><line x1="515.91" y1="358.00" x2="531.91" y2="358.00"/></g>
+<rect x="554.50" y="298.16" width="53.19" height="161.84" rx="2" fill="#2563eb"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="581.09" y1="283.49" x2="581.09" y2="312.82"/><line x1="573.09" y1="283.49" x2="589.09" y2="283.49"/><line x1="573.09" y1="312.82" x2="589.09" y2="312.82"/></g>
+<rect x="611.69" y="276.08" width="53.19" height="183.92" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="638.28" y1="260.08" x2="638.28" y2="292.08"/><line x1="630.28" y1="260.08" x2="646.28" y2="260.08"/><line x1="630.28" y1="292.08" x2="646.28" y2="292.08"/></g>
+<text x="552.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">scale_2</text>
+<rect x="745.12" y="267.54" width="53.19" height="192.46" rx="2" fill="#718096"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="771.72" y1="251.34" x2="771.72" y2="283.73"/><line x1="763.72" y1="251.34" x2="779.72" y2="251.34"/><line x1="763.72" y1="283.73" x2="779.72" y2="283.73"/></g>
+<rect x="802.31" y="263.50" width="53.19" height="196.50" rx="2" fill="#0891b2"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="828.91" y1="251.27" x2="828.91" y2="275.73"/><line x1="820.91" y1="251.27" x2="836.91" y2="251.27"/><line x1="820.91" y1="275.73" x2="836.91" y2="275.73"/></g>
+<rect x="859.50" y="174.32" width="53.19" height="285.68" rx="2" fill="#2563eb"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="886.09" y1="153.08" x2="886.09" y2="195.57"/><line x1="878.09" y1="153.08" x2="894.09" y2="153.08"/><line x1="878.09" y1="195.57" x2="894.09" y2="195.57"/></g>
+<rect x="916.69" y="111.29" width="53.19" height="348.71" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="943.28" y1="87.84" x2="943.28" y2="134.74"/><line x1="935.28" y1="87.84" x2="951.28" y2="87.84"/><line x1="935.28" y1="134.74" x2="951.28" y2="134.74"/></g>
+<text x="857.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">scale_3</text>
+<rect x="95" y="526" width="14" height="12" rx="2" fill="#718096"/><text x="115" y="537" font-family="Arial" font-size="13">RR</text>
+<rect x="310" y="526" width="14" height="12" rx="2" fill="#0891b2"/><text x="330" y="537" font-family="Arial" font-size="13">NC</text>
+<rect x="525" y="526" width="14" height="12" rx="2" fill="#2563eb"/><text x="545" y="537" font-family="Arial" font-size="13">ETA</text>
+<rect x="740" y="526" width="14" height="12" rx="2" fill="#d97706"/><text x="760" y="537" font-family="Arial" font-size="13">Delay-aware ETA</text>
+</svg>

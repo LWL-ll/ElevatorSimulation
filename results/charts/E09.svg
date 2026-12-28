@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="520.0" y="38" text-anchor="middle" font-family="Arial" font-size="24" fill="#172b42">E09 - Sustained high demand</text>
+<text x="20" y="271.0" font-family="Arial" font-size="13" text-anchor="middle" transform="rotate(-90 20 271.0)">P95 waiting time (s)</text>
+<text x="520.0" y="60" text-anchor="middle" font-family="Arial" font-size="13" fill="#607386">Error bars: mean ± 1 sample SD (lower bound clipped at 0)</text>
+<line x1="95" y1="460.00" x2="1010" y2="460.00" stroke="#dde6ee"/>
+<text x="85" y="464.00" text-anchor="end" font-family="Arial" font-size="12">0.00</text>
+<line x1="95" y1="384.40" x2="1010" y2="384.40" stroke="#dde6ee"/>
+<text x="85" y="388.40" text-anchor="end" font-family="Arial" font-size="12">80.00</text>
+<line x1="95" y1="308.80" x2="1010" y2="308.80" stroke="#dde6ee"/>
+<text x="85" y="312.80" text-anchor="end" font-family="Arial" font-size="12">160.00</text>
+<line x1="95" y1="233.20" x2="1010" y2="233.20" stroke="#dde6ee"/>
+<text x="85" y="237.20" text-anchor="end" font-family="Arial" font-size="12">240.00</text>
+<line x1="95" y1="157.60" x2="1010" y2="157.60" stroke="#dde6ee"/>
+<text x="85" y="161.60" text-anchor="end" font-family="Arial" font-size="12">320.00</text>
+<line x1="95" y1="82.00" x2="1010" y2="82.00" stroke="#dde6ee"/>
+<text x="85" y="86.00" text-anchor="end" font-family="Arial" font-size="12">400.00</text>
+<rect x="390.50" y="219.03" width="78.00" height="240.97" rx="2" fill="#718096"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="429.50" y1="137.98" x2="429.50" y2="300.07"/><line x1="421.50" y1="137.98" x2="437.50" y2="137.98"/><line x1="421.50" y1="300.07" x2="437.50" y2="300.07"/></g>
+<rect x="472.50" y="180.28" width="78.00" height="279.72" rx="2" fill="#0891b2"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="511.50" y1="103.17" x2="511.50" y2="257.39"/><line x1="503.50" y1="103.17" x2="519.50" y2="103.17"/><line x1="503.50" y1="257.39" x2="519.50" y2="257.39"/></g>
+<rect x="554.50" y="319.29" width="78.00" height="140.71" rx="2" fill="#2563eb"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="593.50" y1="309.96" x2="593.50" y2="328.62"/><line x1="585.50" y1="309.96" x2="601.50" y2="309.96"/><line x1="585.50" y1="328.62" x2="601.50" y2="328.62"/></g>
+<rect x="636.50" y="315.79" width="78.00" height="144.21" rx="2" fill="#d97706"/>
+<g stroke="#172b42" stroke-width="1.5"><line x1="675.50" y1="290.76" x2="675.50" y2="340.83"/><line x1="667.50" y1="290.76" x2="683.50" y2="290.76"/><line x1="667.50" y1="340.83" x2="683.50" y2="340.83"/></g>
+<text x="552.50" y="485" text-anchor="middle" font-family="Arial" font-size="13">long_high_load</text>
+<rect x="95" y="526" width="14" height="12" rx="2" fill="#718096"/><text x="115" y="537" font-family="Arial" font-size="13">RR</text>
+<rect x="310" y="526" width="14" height="12" rx="2" fill="#0891b2"/><text x="330" y="537" font-family="Arial" font-size="13">NC</text>
+<rect x="525" y="526" width="14" height="12" rx="2" fill="#2563eb"/><text x="545" y="537" font-family="Arial" font-size="13">ETA</text>
+<rect x="740" y="526" width="14" height="12" rx="2" fill="#d97706"/><text x="760" y="537" font-family="Arial" font-size="13">Delay-aware ETA</text>
+</svg>
